@@ -185,16 +185,14 @@
   </section>
 
   <section xml:id="introduction-supported-distributions-registration">
-    <title>Supported distributions and registration options</title>
+    <title>Subscription options</title>
     <para>
-      This table shows which Linux distributions are supported with &productname; &productnumber;.
-    </para>
-    <para>
-      &productname; subscriptions also include an entitlement for a registration tool to manage
+      This table shows the subscriptions that are available for &productname; &productnumber;.
+      Each subscription also includes an entitlement for a registration tool to manage
       package updates.
     </para>
-    <table xml:id="supported-distros-and-reg-tools" pgwide="1">
-      <title>Supported distributions and registration options</title>
+    <table xml:id="subscription-options" pgwide="1">
+      <title>&productname; subscription options</title>
       <tgroup cols="3">
       <colspec colname="c1" colwidth="2.6*"/>
       <colspec colname="c2" colwidth="4.5*"/>
@@ -202,8 +200,9 @@
         <thead>
           <row>
             <entry>Subscription</entry>
-            <entry>Supported distributions</entry>
-            <entry>Registration options</entry>
+            <entry>Supported distributions<footnote><para>&centos;&nbsp;Stream is not supported,
+            and there is no &centos; Linux 10.</para></footnote></entry>
+            <entry>Registration tools</entry>
           </row>
         </thead>
         <tbody>
@@ -267,11 +266,30 @@
         </tbody>
       </tgroup>
     </table>
-    <important role="compact">
-      <para>
-      &centos;&nbsp;Stream is not supported, and there is no &centos; Linux 10.
-      </para>
-    </important>
+    <para>
+      Choose the registration tool that works best for your infrastructure:
+    </para>
+    <variablelist>
+      <varlistentry>
+        <term><link xlink:href="https://www.suse.com/products/multi-linux-manager/">&smlm;</link></term>
+        <listitem>
+          <para>
+            &smlm; is a lifecycle management system for mixed Linux environments. The &smlm; Server
+            is registered to the &scc;, and other systems are registered as clients of &smlm; and
+            receive packages from it directly.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><link xlink:href="https://documentation.suse.com/sles/15-SP7/html/SLES-all/book-rmt.html">&rmtool; (&rmt;)</link></term>
+        <listitem>
+          <para>
+            &rmt; is a proxy system for the &scc;. The &rmt; server is registered to the &scc;, and
+            other systems are registered as clients of &rmt; and receive packages from it directly.
+          </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
     <important role="compact">
       <para>
         Registering &rhla; &productnumber; directly to the &scc; is not currently supported.
