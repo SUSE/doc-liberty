@@ -101,7 +101,7 @@
     </para>
     <important role="compact">
       <para>
-        &centos;&nbsp;Stream is not supported.
+        &centos;&nbsp;Stream isn't supported.
       </para>
     </important>
     <table xml:id="supported-versions">
@@ -207,7 +207,7 @@
         <thead>
           <row>
             <entry>Subscription</entry>
-            <entry>Supported distributions<footnote><para>&centos;&nbsp;Stream is not supported,
+            <entry>Supported distributions<footnote><para>&centos;&nbsp;Stream isn't supported,
             and there is no &centos; Linux 10.</para></footnote></entry>
             <entry>Registration tools<footnote><para>Registering &rhla; &productnumber; directly to
             the &scc; isn't supported.</para></footnote></entry>
