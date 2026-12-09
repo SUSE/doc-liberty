@@ -43,10 +43,10 @@
     </meta>
     <revhistory xml:id="rh-art-introduction">
       <revision>
-        <date>2026-11-18</date><!-- Change date after review -->
+        <date>2026-12-10</date>
         <revdescription>
           <para>
-            Initial version
+            Initial version for &productname; &productnumber;
           </para>
         </revdescription>
       </revision>
