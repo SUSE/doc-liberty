@@ -49,6 +49,14 @@
   </meta>
   <revhistory xml:id="rh-art-quickstart-rmt">
     <revision>
+      <date>2026-11-18</date><!-- Change date after review -->
+      <revdescription>
+        <para>
+          Updated the introduction
+        </para>
+      </revdescription>
+    </revision>
+    <revision>
       <date>2026-05-07</date>
       <revdescription>
         <para>
