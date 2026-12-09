@@ -61,6 +61,13 @@
       and Resilient Storage Add-Ons.
     </para>
     <para>
+      To switch to &productname;, you can register your system with either &smlm; or &suse;'s
+      &rmtool; (registering &rhla; &productnumber; directly to the &scc; isn't supported).
+      Switching to &productname; replaces the &rh; repositories and release package with the
+      &suse; repositories and release package. The package manager doesn't change, so you can
+      still use <command>dnf</command>.
+    </para>
+    <para>
       &productname; is a support offering, <emphasis>not</emphasis> a new Linux distribution.
       It provides 100% binary compatibility, including API and ABI 100% compatibility.
       Applications certified for &rhla; are expected to have equivalent performance and
@@ -94,7 +101,7 @@
     </para>
     <important role="compact">
       <para>
-      &centos;&nbsp;Stream is not supported.
+        &centos;&nbsp;Stream is not supported.
       </para>
     </important>
     <table xml:id="supported-versions">
@@ -202,7 +209,8 @@
             <entry>Subscription</entry>
             <entry>Supported distributions<footnote><para>&centos;&nbsp;Stream is not supported,
             and there is no &centos; Linux 10.</para></footnote></entry>
-            <entry>Registration tools</entry>
+            <entry>Registration tools<footnote><para>Registering &rhla; &productnumber; directly to
+            the &scc; isn't supported.</para></footnote></entry>
           </row>
         </thead>
         <tbody>
@@ -290,11 +298,53 @@
         </listitem>
       </varlistentry>
     </variablelist>
-    <important role="compact">
-      <para>
-        Registering &rhla; &productnumber; directly to the &scc; is not currently supported.
-      </para>
-    </important>
+  </section>
+
+  <section xml:id="introduction-limitations">
+    <title>Considerations and limitations</title>
+    <para>
+      Keep the following information in mind when using &productname;:
+    </para>
+    <itemizedlist>
+      <listitem>
+        <para>
+          &productname; is a support offering, not a new Linux distribution.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          Only &x86-64; is supported.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          Only the latest minor version of each &rhla; release is supported.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          &centos; Stream isn't supported.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          Registering &rhla; &productnumber; directly to the &scc; isn't supported.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          Some components, such as channels and repositories, still use the name &reponame;.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          The &productname; repositories will grow over time because older package versions aren't
+          removed. Depending on the version and how many channels or repositories you enable,
+          you might need multiple terabytes of disk space available on your &rmt; server or
+          &smlm; Server.
+        </para>
+      </listitem>
+    </itemizedlist>
   </section>
 
   <section xml:id="introduction-more-info">

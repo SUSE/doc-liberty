@@ -20,7 +20,8 @@
 
   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="snip-product-description.xml"/>
   <para>
-    An optional &ha; extension is also available.
+    An optional &ha; extension is also available, providing package updates for &rhla;'s &ha;
+    and Resilient Storage Add-Ons.
   </para>
 
   <para condition="rmt">
@@ -33,6 +34,12 @@
     mixed Linux environments. The &smlm; Server is registered to the &scc;, and other systems are
     registered as clients of &smlm; and receive packages from it directly.
   </para>
+
+  <important role="compact">
+    <para>
+      Registering &rhla; &productnumber; directly to the &scc; isn't supported.
+    </para>
+  </important>
 
   <itemizedlist condition="rmt">
     <title>Procedure overview</title>

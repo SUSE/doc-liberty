@@ -8,7 +8,6 @@ xmlns:xi="http://www.w3.org/2001/XInclude"
 xmlns:xlink="http://www.w3.org/1999/xlink">
   &productname; provides continuous security patches and updates for &rhel; from repositories
   provided by &suse;. This means you get support from &suse; without migrating your existing
-  infrastructure to a different operating system. Switching to &productname; replaces the &rh;
-  repositories and release package with the &suse; repositories and release package.
-  The package manager doesn't change, so you can still use <command>dnf</command>.
+  infrastructure to a different operating system.
+  Updates from the &suse;-provided repositories follow the latest minor version of each &rhla; release and are only available for &x86-64;.
 </para>
