@@ -47,6 +47,14 @@
   </meta>
   <revhistory xml:id="rh-art-suma-quickstart">
     <revision>
+      <date>2026-12-10</date>
+      <revdescription>
+        <para>
+          Updated the introduction
+        </para>
+      </revdescription>
+    </revision>
+    <revision>
       <date>2025-10-27</date>
       <revdescription>
         <para>
@@ -89,7 +97,7 @@
   </revhistory>
  </info>
 
-<xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="introduction.xml"/>
+<xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="registration-introduction.xml"/>
 
   <section xml:id="deploy-suma">
     <title>Deploying &smlm;</title>
@@ -121,7 +129,7 @@
     </para>
     <important role="compact">
       <para>
-      &centos; Stream is not supported.
+      &centos; Stream isn't supported.
       </para>
     </important>
     <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="snip-uefi-secure-boot.xml"/>
