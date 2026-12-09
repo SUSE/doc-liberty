@@ -20,7 +20,9 @@
 
  <para>
   Use this procedure to register &rhel; &productnumber; or &centos; Linux &productnumber; as
-  a client of &rmt;.
+  a client of &rmt;. Switching to &productname; replaces the &rh; or &centos; repositories and
+  release package with the &suse; repositories and release package. The package manager doesn't
+  change, so you can still use <command>dnf</command>.
  </para>
  <important role="compact">
   <para>
@@ -30,7 +32,7 @@
  </important>
  <important role="compact">
   <para>
-   &centos; Stream is not supported.
+   &centos; Stream isn't supported.
   </para>
  </important>
  <itemizedlist>
