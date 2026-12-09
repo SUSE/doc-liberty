@@ -54,6 +54,14 @@
   </meta>
   <revhistory xml:id="rh-art-quickstart">
     <revision>
+      <date>2026-12-10</date>
+      <revdescription>
+        <para>
+          Updated the introduction
+        </para>
+      </revdescription>
+    </revision>
+    <revision>
       <date>2025-10-27</date>
       <revdescription>
         <para>
@@ -79,7 +87,8 @@
 
    <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="snip-product-description.xml"/>
    <para>
-    Optional &ha; repositories are also available.
+    Optional &ha; repositories are also available, providing package updates for &rhla;'s &ha;
+    and Resilient Storage Add-Ons..
    </para>
    <important role="compact">
     <para>

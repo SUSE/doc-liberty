@@ -21,6 +21,9 @@
  <para>
   Use this procedure to register &centos; Linux &productnumber; directly with the &scc;.
   To automate the process, &suse; provides a registration script in a publicly available repository.
+  Switching to &productname; replaces the &centos; repositories and release package with the &suse;
+  repositories and release package. The package manager doesn't change, so you can still use
+  <command>yum</command>.
  </para>
  <important role="compact">
   <para>
