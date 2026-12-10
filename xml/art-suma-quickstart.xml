@@ -40,8 +40,8 @@
    <dm:editurl>https://github.com/SUSE/doc-liberty/edit/maintenance/SLL8/xml/</dm:editurl>
    <dm:translation>no</dm:translation>
   </dm:docmanager>  <meta name="title" its:translate="yes">Registering &rhla; &productnumber; or &centos; Linux &productnumber; with &smlm;</meta>
-  <meta name="description" its:translate="yes">How to use &productname; and &smlm; to update &rhla; &productnumber; or &centos; Linux &productnumber;.</meta>
-  <meta name="social-descr" its:translate="yes">Use &smlm; to update &rhla; &productnumber; or &centos; Linux &productnumber;.</meta>
+  <meta name="description" its:translate="yes">How to use &productname; and &smlm; to update &rhla; &productnumber; or &centos; Linux &productnumber;</meta>
+  <meta name="social-descr" its:translate="yes">Use &smlm; to update &rhla; &productnumber; or &centos; Linux &productnumber;</meta>
   <meta name="task" its:translate="yes">
     <phrase>Upgrade &amp; Update</phrase>
     <phrase>Administration</phrase>
